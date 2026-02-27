@@ -68,3 +68,72 @@
 .navLink:hover::after {
     width: 100%;
 }
+
+/* Mobile Menu Button */
+.mobileMenuBtn {
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 24px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 101;
+}
+
+.bar {
+    width: 100%;
+    height: 2px;
+    background-color: var(--text-primary);
+    transition: all 0.3s linear;
+    position: relative;
+    transform-origin: 1px;
+}
+
+.mobileMenuBtn.open .bar:nth-child(1) {
+    transform: rotate(45deg);
+}
+
+.mobileMenuBtn.open .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.mobileMenuBtn.open .bar:nth-child(3) {
+    transform: rotate(-45deg);
+}
+
+/* Mobile Navigation Drawer */
+@media (max-width: 768px) {
+    .mobileMenuBtn {
+        display: flex;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        background: rgba(10, 10, 10, 0.98);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        position: fixed;
+        top: 0;
+        right: -100vw;
+        width: 100vw;
+        height: 100vh;
+        padding-top: 120px;
+        transition: right 0.4s ease-in-out;
+        z-index: 99;
+    }
+
+    .navOpen {
+        right: 0;
+    }
+
+    .navLink {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+    }
+}
