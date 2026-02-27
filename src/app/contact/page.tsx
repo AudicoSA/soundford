@@ -1,5 +1,5 @@
 import HeroSection from '@/components/HeroSection';
-import Button from '@/components/Button';
+import ContactForm from '@/components/ContactForm';
 import styles from './contact.module.css';
 
 export default function ContactPage() {
@@ -49,36 +49,7 @@ export default function ContactPage() {
                         <div className={styles.formColumn}>
                             <div className={`${styles.formWrapper} glass-panel`}>
                                 <h3 className={styles.formTitle}>Request an Appointment</h3>
-                                <form className={styles.form}>
-                                    <div className={styles.formGroup}>
-                                        <label htmlFor="name" className={styles.label}>Full Name</label>
-                                        <input type="text" id="name" className={styles.input} placeholder="John Doe" />
-                                    </div>
-
-                                    <div className={styles.formGroup}>
-                                        <label htmlFor="email" className={styles.label}>Email Address</label>
-                                        <input type="email" id="email" className={styles.input} placeholder="john@example.com" />
-                                    </div>
-
-                                    <div className={styles.formGroup}>
-                                        <label htmlFor="interest" className={styles.label}>Primary Interest</label>
-                                        <select id="interest" className={styles.input}>
-                                            <option value="dali">Dali Loudspeakers</option>
-                                            <option value="cambridge">Cambridge Audio Electronics</option>
-                                            <option value="system">Full System Consultation</option>
-                                            <option value="other">Other</option>
-                                        </select>
-                                    </div>
-
-                                    <div className={styles.formGroup}>
-                                        <label htmlFor="message" className={styles.label}>Message</label>
-                                        <textarea id="message" className={styles.textarea} placeholder="Tell us about your current system or what you'd like to experience..." rows={4}></textarea>
-                                    </div>
-
-                                    <Button type="button" variant="primary" className={styles.submitBtn}>
-                                        Send Request
-                                    </Button>
-                                </form>
+                                <ContactForm />
                             </div>
                         </div>
 
